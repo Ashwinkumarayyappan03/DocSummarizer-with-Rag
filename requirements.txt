@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+pypdf
+python-docx
+sentencepiece
+accelerate
