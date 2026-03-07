@@ -1,4 +1,4 @@
-# 🤖 DocBot — Offline Document Summarizer & QA Bot
+cd # 🤖 DocBot — Offline Document Summarizer & QA Bot
 
 > Transformer-based document AI. No API keys. No internet. 100% private.
 
