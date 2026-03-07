@@ -81,8 +81,8 @@ Frontend will open at: http://localhost:3000
 | Model | Purpose | Size |
 |-------|---------|------|
 | sentence-transformers/all-MiniLM-L6-v2 | Text embeddings | ~90 MB |
-| facebook/bart-large-cnn | Summarization | ~1.6 GB |
-| deepset/roberta-base-squad2 | Question Answering | ~500 MB |
+| Mistral 7B via Ollama | Summarization AND  Q & A| ~4 GB |
+
 
 All models are downloaded once from HuggingFace and cached locally.
 After that, NO internet connection is needed at all.
